@@ -1,0 +1,12 @@
+pypdf
+python-docx
+pandas
+openpyxl
+psycopg2-binary
+pgvector
+sentence-transformers
+fastapi
+uvicorn
+python-multipart
+google-generativeai
+boto3

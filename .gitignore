@@ -1,0 +1,27 @@
+# Virtual Environment
+myEnv/
+venv/
+.venv/
+env/
+
+# Secrets & Config
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# IDE Settings
+.vscode/
+.idea/
+
+# Local Storage (since we use S3 now)
+local_storage/
+data/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+
+
